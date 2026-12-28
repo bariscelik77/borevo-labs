@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="360" viewBox="-8 -8 336 360" role="img" aria-label="Borevo Labs">
+  <title>Borevo Labs</title>
+<g id="monogram">
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M32 0H196C255 0 298 37 298 84C298 111 285 134 263 149C298 165 320 197 320 239C320 301 274 344 209 344H32C14.327 344 0 329.673 0 312V277C0 206 131 166 198 133C217 124 227 111 227 90C227 66 209 49 182 49H71V130H175C119 145 45 169 0 200V32C0 14.327 14.327 0 32 0Z M74 295H202C237 295 260 271 260 239C260 205 237 181 201 181C150 181 74 238 74 295Z"/>
+  <circle fill="#FF9D40" cx="196" cy="238" r="33"/>
+</g>
+</svg>
