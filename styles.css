@@ -241,3 +241,16 @@ details[open] > summary .expand, .feature-details[open] > summary span { transfo
   .yuvaly-devices { padding: 9px 6px; gap: 5%; }
   .yuvaly-devices img { border-width: 3px; border-radius: 9px; }
 }
+
+/* Clear product availability and direct studio contact. */
+.product-state small { display:block; font:500 11px/1.4 system-ui,sans-serif; letter-spacing:0; text-transform:none; color:var(--muted); }
+.contact-email { text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.footer-trust { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px 24px; font-size:12px; padding-top:18px; margin-top:22px; border-top:1px solid #88abb04d; }
+.footer-trust a { text-decoration:underline; text-underline-offset:3px; }
+.footer-trust nav { display:flex; flex-wrap:wrap; gap:8px 18px; }
+@media (max-width:760px) {
+  .compact-product .product-state { max-width:95px; white-space:normal; }
+  .product-state small { font-size:10px; }
+  .footer-trust { flex-direction:column; text-align:center; gap:12px; }
+  .footer-trust nav { justify-content:center; }
+}
