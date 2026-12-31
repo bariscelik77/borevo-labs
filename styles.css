@@ -227,3 +227,17 @@ details[open] > summary .expand, .feature-details[open] > summary span { transfo
   .support-grid { grid-template-columns:1fr; }
   .compact-product summary { gap:8px; grid-template-columns: 32px minmax(0,1fr) auto 20px; }
 }
+
+/* Keep the actual Yuvaly logo and both demo screens visible in the banner. */
+.yuvaly-gallery { grid-template-rows: minmax(0, 1fr); }
+.yuvaly-brand { min-height: 0; max-height: 100%; padding-inline: 10px; }
+.yuvaly-devices { min-height: 0; padding: 12px 10px; gap: 7%; }
+.yuvaly-devices img { height: 96%; max-height: 100%; width: auto; max-width: 44%; object-fit: contain; }
+.yuvaly-devices img:first-child { transform: rotate(-4deg); }
+.yuvaly-devices img:last-child { transform: rotate(5deg); }
+@media (max-width: 760px) {
+  .yuvaly-gallery { grid-template-columns: 34% 66%; }
+  .yuvaly-brand { padding-inline: 4px; }
+  .yuvaly-devices { padding: 9px 6px; gap: 5%; }
+  .yuvaly-devices img { border-width: 3px; border-radius: 9px; }
+}
