@@ -254,3 +254,14 @@ details[open] > summary .expand, .feature-details[open] > summary span { transfo
   .footer-trust { flex-direction:column; text-align:center; gap:12px; }
   .footer-trust nav { justify-content:center; }
 }
+
+/* Editorial details — highlight outcomes and make product facts easy to scan. */
+h1 em, .gallery-heading em, .about-section h2 em, .support-heading h2 em { font-style:italic; }
+.support-section { background:#f8f3e8; }
+.support-heading h2 em { color:#004553; }
+.how-title { font:600 21px/1.25 var(--display); color:#fff; margin:18px 0 8px; letter-spacing:-.02em; }
+.product-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:14px; row-gap:10px; border-top:1px solid #b8c7c5; margin:12px 0 0; padding-top:12px; }
+.product-facts div { min-width:0; }
+.product-facts dt { font:700 10px/1.35 system-ui,sans-serif; letter-spacing:.07em; text-transform:uppercase; color:#41646b; }
+.product-facts dd { font:500 12px/1.45 system-ui,sans-serif; margin:4px 0 0; overflow-wrap:anywhere; }
+.support-heading .contact-email { color:#004553; font-weight:700; }
